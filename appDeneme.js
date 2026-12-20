@@ -12661,7 +12661,7 @@ function checkIncomingModuleAPI() {
 }
 
 var ASM_CONSTS = {
-  12679528: () => {
+  12679576: () => {
     Module.qtSuspendResumeControl = ({
       resume: null,
       asyncifyEnabled: false,
@@ -12669,7 +12669,7 @@ var ASM_CONSTS = {
       pendingEvents: []
     });
   },
-  12679647: $0 => {
+  12679695: $0 => {
     let index = $0;
     let control = Module.qtSuspendResumeControl;
     let handler = arg => {
